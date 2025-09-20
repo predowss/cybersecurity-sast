@@ -1,0 +1,8 @@
+# Regras extras (além dos pacotes prontos)
+rules:
+  - id: no-hardcoded-credentials
+    languages: [python, javascript, typescript, go, java]
+    severity: HIGH
+    message: "Credenciais hardcoded."
+    patterns:
+      - pattern: $CRED = "..."
